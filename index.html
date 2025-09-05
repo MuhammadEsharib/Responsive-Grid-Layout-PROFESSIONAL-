@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Grid Layout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="grid-container">
+        <header>Responsive Grid Layout
+            <button class="sidebutton" id="toggle-sidebar" aria-label="Toggle Sidebar">&#9776;</button>
+        </header>
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                    <li><span>🏠</span> <span>Home</span></li>
+                    <li><span>📄</span> <span>Documents</span></li>
+                    <li><span>📧</span> <span>Messages</span></li>
+                    <li><span>⚙️</span> <span>Settings</span></li>
+                </ul>
+            </nav>
+        </aside>
+        <main>
+            <section class="media">
+                <video controls>
+                    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm"
+                        type="video/webm">
+                </video>
+            </section>
+            <section class="text">
+                <p>This layout demonstrates a responsive grid with sidebar toggle, animations, and multiple content
+                    types.
+                </p>
+                <img src="nature-image.jpg" alt="nature landscape">
+            </section>
+            <section class="cards" aria-label="featured-cards">
+                <div class="card">Card One</div>
+                <div class="card">Card Two</div>
+                <div class="card">Card Three</div>
+                <div class="card">Card Four</div>
+            </section>
+            <div class="contact form">
+                <h3>Contact Us</h3>
+                <form action="https://formsubmit.co/muhammadesharib1@gmail.com" method="POST">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </main>
+        <footer>
+            &copy;2025 Muhammad Esharib.<!--(Your Company)--> All Rights Reserved.
+        </footer>
+    </div>
+    <script>
+        const toggleBtn = document.getElementById("toggle-sidebar");
+        const sidebar = document.querySelector(".sidebar");
+        const grid = document.querySelector(".grid-container");
+
+        toggleBtn.addEventListener("click", () => {
+            sidebar.classList.toggle("collapsed");
+            grid.classList.toggle("collapsed");
+        });
+    </script>
+
+</body>
+
+</html>
